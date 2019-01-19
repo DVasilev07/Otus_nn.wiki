@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-pri/T744SH89M-FFGFEB4E5/download/)
+![](/Users/dmitri/Downloads/______________________________________________________.pdf.pdf)![](https://files.slack.com/files-pri/T744SH89M-FFGFEB4E5/download/)
